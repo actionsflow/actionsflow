@@ -16,6 +16,7 @@ Here is the actions that we found you can use, you can find more at <https://git
 > You can also see more awesome github actions at <https://github.com/sdras/awesome-actions>
 
 - [Amazon Chime "Chime Webhook"](https://github.com/marketplace/actions/amazon-chime-chime-webhook-action-for-github-actions) - Send message to Amazon Chime chat rooms.
+- [Automation Integration Preflight](https://github.com/tinyopsstudio/automation-integration-preflight-action) - Check public pages for automation-readiness evidence and save a structured JSON report.
 - [Asana](https://github.com/marketplace/actions/asana-git) - Integrate Asana with Github.
 - [AWS SQS](https://github.com/marketplace/actions/aws-sqs) - Send message to AWS SQS.
 - [Axios request actions](https://github.com/marketplace/actions/axios-action) - Make HTTP requests easily. You can use this to make webhook requests to [Zapier](https://zapier.com/), [Automate](https://automate.io/) or any HTTP server.
